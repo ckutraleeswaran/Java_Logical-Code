@@ -1,0 +1,56 @@
+
+SYNTAX :
+-*-*-*-*-*-
+
+for loop :
+-----------
+for (statement 1; statement 2; statement 3) {
+  // code block to be executed
+}
+=================================================================================
+while loop :
+------------
+while (condition) {
+  // code block to be executed
+}
+=================================================================================
+do while loop :
+-----------------
+do {
+    // code to be executed
+} while (condition);
+=================================================================================
+nested for loop :
+------------------
+for (initialization1; condition1; increment1) {
+    for (initialization2; condition2; increment2) {
+        // code to execute
+    }
+}
+=================================================================================
+for each:
+-----------
+There is also a "for-each" loop, which is used exclusively to loop through elements in an array (or other data structures):
+
+Java Data Structures:
+---------------------
+Data structures are ways to store and organize data so you can use it efficiently.
+
+An array is an example of a data structure, which allows multiple elements to be stored in a single variable.
+
+Java includes many other data structures as well, in the java.util package.
+Each is used to handle data in different ways.
+
+Some of the most common are:
+-------------------------------
+        1.ArrayList
+        2.HashSet
+        3.HashMap
+syntax:
+-------
+for (type variableName : arrayName) {
+  // code block to be executed
+}
+=================================================================================
+
+

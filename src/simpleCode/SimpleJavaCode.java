@@ -66,9 +66,9 @@ public class SimpleJavaCode {
     public static void main(String[] args) {
         SimpleJavaCode obj = new SimpleJavaCode();
 
-//        obj.forLoop();
-//        obj.whileLoop();
-//        obj.doWhileLoop();
-          obj.nestedForLoop();
+        obj.forLoop();
+        obj.whileLoop();
+        obj.doWhileLoop();
+        obj.nestedForLoop();
     }
 }

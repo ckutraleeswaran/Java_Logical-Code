@@ -63,7 +63,6 @@ public class SimpleJavaCode {
                 }
             }
     }
-
     public void breakUsing(){
         for (int i = 101 ; i < 111 ; i++){
             System.out.println("i value is : " + i);
@@ -73,6 +72,16 @@ public class SimpleJavaCode {
         }
         System.out.println("break used to stop execution because if condition satisfied");
     }
+    public void continueUsing(){
+        int i = 201;
+        do{
+            System.out.println("iteraion : " + i);
+            i++;
+            if(i == 204){
+                continue;
+            }
+        }while( i < 208);
+    }
     public static void main(String[] args) {
         SimpleJavaCode obj = new SimpleJavaCode();
 
@@ -81,5 +90,6 @@ public class SimpleJavaCode {
         obj.doWhileLoop();
         obj.nestedForLoop();
         obj.breakUsing();
+        obj.continueUsing();
     }
 }
